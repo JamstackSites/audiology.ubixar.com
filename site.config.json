@@ -1,10 +1,1 @@
-{
-  "name": "Clearwave Hearing Clinic",
-  "description": "Hearing checks, discreet hearing aids and tinnitus care, with rebates and funding explained in plain English. Request an appointment online.",
-  "domain": "next-audiology-calm.jamstacks.net",
-  "jamstacks": {
-    "siteId": "",
-    "cdnUrl": "https://cdn.jamstacks.net"
-  },
-  "timeZone": "Australia/Melbourne"
-}
+{"name":"Clearwave Hearing Clinic","description":"Hearing checks, discreet hearing aids and tinnitus care, with rebates and funding explained in plain English. Request an appointment online.","domain":"","jamstacks":{"siteId":"","cdnUrl":""},"timeZone":"Australia/Melbourne","provisioningId":"8f9625cf0a14416caa1cba265cfc986a"}
